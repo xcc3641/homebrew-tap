@@ -26,7 +26,7 @@ cask "gocast" do
               args:       [
                 "-c",
                 'd="$HOME/Library/Application Support/com.hugo.gocast"; ' \
-                'p=$(tr -cd 0-9 < "$d/terminal-host.pid" 2>/dev/null); ' \
+                'p=$(tr -cd 0-9 2>/dev/null < "$d/terminal-host.pid"); ' \
                 '[ -n "$p" ] || exit 0; ' \
                 'case "$(ps -ww -o command= -p "$p" 2>/dev/null)" in ' \
                 '*"/Contents/MacOS/Gocast --terminal-host $d") kill -TERM "$p" ;; esac; ' \
