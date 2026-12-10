@@ -1,6 +1,6 @@
 cask "gocast" do
-  version "0.3.7"
-  sha256 "d41ef832362b189185ead31a6de97210548ab6897ce8cc488e00ebb8c19feb6d"
+  version "0.3.8"
+  sha256 "3e2855642c24e7335a7e7371c1da7418687c9e4b4b098ce09063e95d984bf893"
 
   url "https://github.com/xcc3641/gocast/releases/download/v#{version}/gocast-#{version}-arm64.dmg"
   name "Gocast"
