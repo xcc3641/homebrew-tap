@@ -1,6 +1,6 @@
 cask "gocast" do
-  version "0.4.1"
-  sha256 "53bb4af0bf7b51aba7394fbd486da7678f43d24474df175dc94a6fc693d4c49d"
+  version "0.4.2"
+  sha256 "2db12a3db7f1a77abaa34464b7e56fdd4d18542f2226137414f602b06ee4730b"
 
   url "https://github.com/xcc3641/gocast/releases/download/v#{version}/gocast-#{version}-arm64.dmg"
   name "Gocast"
@@ -17,6 +17,7 @@ cask "gocast" do
   depends_on macos: :ventura
 
   app "Gocast.app"
+  binary "#{appdir}/Gocast.app/Contents/Resources/bin/gocast"
 
   # The floating terminal keeps its shells in a helper process that outlives
   # the app; stop it only when it really is Gocast's own helper.
